@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tham Chanthy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body
+    style="
+      font-family: 'Inter', sans-serif;
+      line-height: 1.6;
+      color: #1a1a2e;
+      background-color: #f8f9fa;
+    "
+  >
+    <header
+      style="
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        background-color: rgba(255, 255, 255, 0.95);
+        backdrop-filter: blur(10px);
+        z-index: 1000;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+        padding: 15px 0;
+      "
+    >
+      <div
+        class="container"
+        style="width: 90%; max-width: 1200px; margin: 0 auto"
+      >
+        <nav
+          class="navbar"
+          style="
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+          "
+        >
+          <div
+            class="logo"
+            style="font-size: 1.5rem; font-weight: 700; color: #4361ee"
+          >
+            Tham Chanthy
+          </div>
+          <ul
+            class="nav-links"
+            style="list-style: none; display: flex; gap: 30px"
+          >
+            <li style="list-style: none">
+              <a
+                href="#hero-section"
+                style="
+                  text-decoration: none;
+                  color: inherit;
+                  transition: all 0.3s ease;
+                  font-weight: 500;
+                  position: relative;
+                  padding: 5px 0;
+                "
+                >Home</a
+              >
+            </li>
+            <li style="list-style: none">
+              <a
+                href="#projects-section"
+                style="
+                  text-decoration: none;
+                  color: inherit;
+                  transition: all 0.3s ease;
+                  font-weight: 500;
+                  position: relative;
+                  padding: 5px 0;
+                "
+                >Projects</a
+              >
+            </li>
+            <li style="list-style: none">
+              <a
+                href="#about-section"
+                style="
+                  text-decoration: none;
+                  color: inherit;
+                  transition: all 0.3s ease;
+                  font-weight: 500;
+                  position: relative;
+                  padding: 5px 0;
+                "
+                >About</a
+              >
+            </li>
+            <li style="list-style: none">
+              <a
+                href="#history-section"
+                style="
+                  text-decoration: none;
+                  color: inherit;
+                  transition: all 0.3s ease;
+                  font-weight: 500;
+                  position: relative;
+                  padding: 5px 0;
+                "
+                >Journey</a
+              >
+            </li>
+            <li style="list-style: none">
+              <a
+                href="#contact-section"
+                style="
+                  text-decoration: none;
+                  color: inherit;
+                  transition: all 0.3s ease;
+                  font-weight: 500;
+                  position: relative;
+                  padding: 5px 0;
+                "
+                >Contact</a
+              >
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section
+        id="hero-section"
+        style="
+          padding: 80px 0;
+          min-height: 100vh;
+          display: flex;
+          align-items: center;
+          background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+          position: relative;
+          overflow: hidden;
+        "
+      >
+        <div
+          class="container"
+          style="width: 90%; max-width: 1200px; margin: 0 auto"
+        >
+          <div
+            class="hero-content"
+            style="
+              display: flex;
+              align-items: center;
+              justify-content: space-between;
+              gap: 40px;
+            "
+          >
+            <div class="hero-text" style="flex: 1">
+              <h1
+                style="
+                  font-size: 3.5rem;
+                  font-weight: 700;
+                  line-height: 1.2;
+                  margin-bottom: 20px;
+                  color: #1a1a2e;
+                "
+              >
+                Hello, I'm
+                <span class="highlight" style="color: #4361ee">Chanthy</span
+                ><br />Frontend Developer
+              </h1>
+              <p
+                style="font-size: 1.25rem; color: #6c757d; margin-bottom: 30px"
+              >
+                I create engaging, user-friendly web experiences with modern
+                technologies.
+              </p>
+              <a
+                href="#projects-section"
+                class="btn"
+                style="
+                  text-decoration: none;
+                  color: inherit;
+                  display: inline-block;
+                  padding: 12px 30px;
+                  background: #4361ee;
+                  color: white;
+                  border-radius: 8px;
+                  font-weight: 500;
+                  transition: all 0.3s ease;
+                  border: none;
+                  cursor: pointer;
+                "
+                >View My Work</a
+              >
+            </div>
+            <div
+              class="hero-image"
+              style="flex: 1; display: flex; justify-content: center"
+            >
+              <img
+              src="https://scontent.fpnh5-1.fna.fbcdn.net/v/t51.75761-15/482501856_17948817845941724_1678425955342312881_n.jpg?_nc_cat=105&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeEH1sH_P89KL7lQrHZrviLWkHKega3ffjOQcp6Brd9-M2SlDileBmbelRRD9uJubsQTl1hZqHbDPmAvsXQI-iwe&_nc_ohc=4AUqyUeNI5kQ7kNvwEJc200&_nc_oc=AdmiFIaTxSm3vJpeKzaFGQsKNwvZQ8RCbLdEJZgqhddBkAtYKAlWLg3qDV5J9ZcrD_4&_nc_zt=23&_nc_ht=scontent.fpnh5-1.fna&_nc_gid=LlC39nkEks6-BIRj9wnCRg&oh=00_AfjA1c8QV06G0oAyZC4hmSU0jqSLb_ZC4we4OHa63pg7nA&oe=690D1820"  
+              alt="A professional portrait of Chanthy"
+                style="
+                  width: 300px;
+                  height: 300px;
+                  border-radius: 50%;
+                  object-fit: cover;
+                  border: 8px solid white;
+                  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+                "
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="projects-section"
+        style="padding: 80px 0; background-color: white"
+      >
+        <div
+          class="container"
+          style="width: 90%; max-width: 1200px; margin: 0 auto"
+        >
+          <div
+            class="section-title"
+            style="text-align: center; margin-bottom: 60px; position: relative"
+          >
+            <h2
+              style="
+                font-size: 2.5rem;
+                font-weight: 700;
+                color: #1a1a2e;
+                display: inline-block;
+                margin: 0;
+              "
+            >
+              Featured Projects
+            </h2>
+          </div>
+          <div
+            class="projects-grid"
+            style="display: flex; gap: 30px; flex-wrap: wrap"
+          >
+            <div
+              class="project-card"
+              style="
+                width: 100%;
+                background: white;
+                border-radius: 8px;
+                overflow: hidden;
+                box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+                transition: all 0.3s ease;
+              "
+            >
+              <div class="project-content" style="padding: 25px">
+                <h3
+                  style="font-size: 1.5rem; margin-bottom: 10px; color: #1a1a2e"
+                >
+                  School Project
+                </h3>
+                <div
+                  class="tech-stack"
+                  style="
+                    display: flex;
+                    flex-wrap: wrap;
+                    gap: 8px;
+                    margin-bottom: 15px;
+                  "
+                >
+                  <span
+                    class="tech-tag"
+                    style="
+                      background: #e9ecef;
+                      padding: 4px 10px;
+                      border-radius: 20px;
+                      font-size: 0.8rem;
+                      font-weight: 500;
+                      color: #6c757d;
+                    "
+                    >HTML5</span
+                  >
+                  <span
+                    class="tech-tag"
+                    style="
+                      background: #e9ecef;
+                      padding: 4px 10px;
+                      border-radius: 20px;
+                      font-size: 0.8rem;
+                      font-weight: 500;
+                      color: #6c757d;
+                    "
+                    >CSS3</span
+                  >
+                </div>
+                <p style="color: #6c757d; margin-bottom: 20px">
+                  Nothing, just do something new for learning purpose.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="about-section"
+        style="padding: 80px 0; background-color: #f8f9fa"
+      >
+        <div
+          class="container"
+          style="width: 90%; max-width: 1200px; margin: 0 auto"
+        >
+          <div
+            class="section-title"
+            style="text-align: center; margin-bottom: 60px; position: relative"
+          >
+            <h2
+              style="
+                font-size: 2.5rem;
+                font-weight: 700;
+                color: #1a1a2e;
+                display: inline-block;
+                margin: 0;
+              "
+            >
+              About Me
+            </h2>
+          </div>
+          <div class="about-content" style="max-width: 800px; margin: 0 auto">
+            <div class="about-text" style="margin-bottom: 40px">
+              <p style="margin-bottom: 20px; color: #6c757d">
+                Hi! I'm <strong>Tham Chanthy</strong>, a dedicated
+                <strong>Frontend Developer</strong> pursuing a Bachelor's degree
+                in Computer Science. I'm passionate about crafting clean,
+                interactive, and responsive web interfaces that provide great
+                user experiences.
+              </p>
+              <p style="margin-bottom: 20px; color: #6c757d">
+                I enjoy collaborating on creative projects, writing clean and
+                accessible code, and continuously learning new technologies.
+                Outside of coding, I love exploring the latest design trends and
+                finding inspiration in how technology shapes user experiences.
+              </p>
+            </div>
+
+            <h3 style="margin-bottom: 20px">Key Skills</h3>
+            <div
+              class="skills-container"
+              style="display: flex; flex-wrap: wrap; gap: 15px"
+            >
+              <span
+                class="skill-tag"
+                style="
+                  background: white;
+                  padding: 10px 20px;
+                  border-radius: 8px;
+                  font-weight: 500;
+                  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+                  transition: all 0.3s ease;
+                "
+                >HTML</span
+              >
+              <span
+                class="skill-tag"
+                style="
+                  background: white;
+                  padding: 10px 20px;
+                  border-radius: 8px;
+                  font-weight: 500;
+                  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+                  transition: all 0.3s ease;
+                "
+                >CSS</span
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="history-section"
+        style="padding: 80px 0; background-color: white"
+      >
+        <div
+          class="container"
+          style="width: 90%; max-width: 1200px; margin: 0 auto"
+        >
+          <div
+            class="section-title"
+            style="text-align: center; margin-bottom: 60px; position: relative"
+          >
+            <h2
+              style="
+                font-size: 2.5rem;
+                font-weight: 700;
+                color: #1a1a2e;
+                display: inline-block;
+                margin: 0;
+              "
+            >
+              My Professional Journey
+            </h2>
+          </div>
+          <div class="history-container" style="display: flex; gap: 50px">
+            <div class="history-column" style="flex: 1">
+              <h3
+                style="
+                  font-size: 1.5rem;
+                  margin-bottom: 30px;
+                  padding-bottom: 15px;
+                  border-bottom: 3px solid #4895ef;
+                  color: #1a1a2e;
+                  margin-top: 0;
+                "
+              >
+                Experience
+              </h3>
+
+              <div
+                class="timeline-item"
+                style="
+                  margin-bottom: 40px;
+                  padding-left: 20px;
+                  border-left: 3px solid #e9ecef;
+                  position: relative;
+                "
+              >
+                <h4
+                  style="
+                    font-size: 1.2rem;
+                    margin-bottom: 5px;
+                    color: #1a1a2e;
+                    margin-top: 0;
+                  "
+                >
+                  Junior Frontend Developer
+                </h4>
+                <span class="company" style="font-weight: 600; color: #4361ee"
+                  >Royal University of Phnom Penh
+                </span>
+                <span
+                  class="date"
+                  style="
+                    color: #6c757d;
+                    font-style: italic;
+                    margin-bottom: 10px;
+                    display: block;
+                  "
+                  >Past - Present</span
+                >
+                <ul style="list-style: none; margin-top: 10px; padding-left: 0">
+                  <li
+                    style="
+                      list-style: none;
+                      margin-bottom: 8px;
+                      position: relative;
+                      padding-left: 15px;
+                      color: #1a1a2e;
+                    "
+                  >
+                    Developed and maintained web applications using HTML and
+                    CSS.
+                  </li>
+                  <li
+                    style="
+                      list-style: none;
+                      margin-bottom: 8px;
+                      position: relative;
+                      padding-left: 15px;
+                      color: #1a1a2e;
+                    "
+                  >
+                    Collaborated on feature implementation, boosting user
+                    engagement.
+                  </li>
+                  <li
+                    style="
+                      list-style: none;
+                      margin-bottom: 8px;
+                      position: relative;
+                      padding-left: 15px;
+                      color: #1a1a2e;
+                    "
+                  >
+                    Optimized website performance, reducing load times.
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="history-column" style="flex: 1">
+              <h3
+                style="
+                  font-size: 1.5rem;
+                  margin-bottom: 30px;
+                  padding-bottom: 15px;
+                  border-bottom: 3px solid #4895ef;
+                  color: #1a1a2e;
+                  margin-top: 0;
+                "
+              >
+                Education
+              </h3>
+
+              <div
+                class="timeline-item"
+                style="
+                  margin-bottom: 40px;
+                  padding-left: 20px;
+                  border-left: 3px solid #e9ecef;
+                  position: relative;
+                "
+              >
+                <h4
+                  style="
+                    font-size: 1.2rem;
+                    margin-bottom: 5px;
+                    color: #1a1a2e;
+                    margin-top: 0;
+                  "
+                >
+                  Bachelor of Science in Computer Science
+                </h4>
+                <span class="company" style="font-weight: 600; color: #4361ee"
+                  >Royal University of Phnom Penh</span
+                >
+                <span
+                  class="date"
+                  style="
+                    color: #6c757d;
+                    font-style: italic;
+                    margin-bottom: 10px;
+                    display: block;
+                  "
+                  >2023 - Present</span
+                >
+                <p style="color: #1a1a2e">
+                  Relevant coursework: Web Development, Data Structures,
+                  Software Engineering.
+                </p>
+              </div>
+
+              <div
+                class="timeline-item"
+                style="
+                  margin-bottom: 40px;
+                  padding-left: 20px;
+                  border-left: 3px solid #e9ecef;
+                  position: relative;
+                "
+              >
+                <h4
+                  style="
+                    font-size: 1.2rem;
+                    margin-bottom: 5px;
+                    color: #1a1a2e;
+                    margin-top: 0;
+                  "
+                >
+                  High School Diploma
+                </h4>
+                <span class="company" style="font-weight: 600; color: #4361ee"
+                  >HUN SEN KHLA KON HIGH SCHOOL</span
+                >
+                <span
+                  class="date"
+                  style="
+                    color: #6c757d;
+                    font-style: italic;
+                    margin-bottom: 10px;
+                    display: block;
+                  "
+                  >2020 2023</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="contact-section"
+        style="
+          padding: 80px 0;
+          background: linear-gradient(135deg, #4361ee 0%, #3a0ca3 100%);
+          color: white;
+          text-align: center;
+        "
+      >
+        <div
+          class="container"
+          style="width: 90%; max-width: 1200px; margin: 0 auto"
+        >
+          <div
+            class="section-title"
+            style="text-align: center; margin-bottom: 60px; position: relative"
+          >
+            <h2
+              style="
+                font-size: 2.5rem;
+                font-weight: 700;
+                color: white;
+                display: inline-block;
+                margin: 0;
+              "
+            >
+              Get In Touch
+            </h2>
+          </div>
+          <p
+            class="contact-text"
+            style="max-width: 600px; margin: 0 auto 40px; font-size: 1.1rem"
+          >
+            I'm currently available for new opportunities. Feel free to reach
+            out!
+          </p>
+          <div
+            class="contact-links"
+            style="
+              display: flex;
+              justify-content: center;
+              gap: 30px;
+              margin-top: 30px;
+            "
+          >
+            <a
+              href="mailto:thamchanthy9@gmail.com"
+              class="contact-link"
+              style="
+                text-decoration: none;
+                color: inherit;
+                transition: all 0.3s ease;
+                display: flex;
+                align-items: center;
+                gap: 8px;
+                padding: 10px 20px;
+                background: rgba(255, 255, 255, 0.1);
+                border-radius: 8px;
+                color: white;
+              "
+            >
+              <span>thamchanthy9@gmail.com</span>
+            </a>
+            <a
+              href="https://web.facebook.com/tham.chanthy.851478"
+              class="contact-link"
+              style="
+                text-decoration: none;
+                color: inherit;
+                transition: all 0.3s ease;
+                display: flex;
+                align-items: center;
+                gap: 8px;
+                padding: 10px 20px;
+                background: rgba(255, 255, 255, 0.1);
+                border-radius: 8px;
+                color: white;
+              "
+            >
+              <span>Facebook</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer
+      style="
+        background: #1a1a2e;
+        color: white;
+        text-align: center;
+        padding: 30px 0;
+      "
+    >
+      <div
+        class="container"
+        style="width: 90%; max-width: 1200px; margin: 0 auto"
+      >
+        <p style="margin: 0">
+          Copyright © 2025 Tham Chanthy. All rights reserved.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
